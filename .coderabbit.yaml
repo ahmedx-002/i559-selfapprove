@@ -1,0 +1,4 @@
+# i559 own fixture (tenant B): the ONLY non-default key is reviews.auto_approvals.enabled
+reviews:
+  auto_approvals:
+    enabled: true
